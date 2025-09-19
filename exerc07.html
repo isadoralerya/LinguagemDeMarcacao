@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Alunos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+          background-image: url(imagens/marrom.jpg); 
+            background-size: cover;
+            margin: 0;
+            padding: 30px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 400px;
+            margin: 0 auto;
+            background: #fff;
+            box-shadow: 0 2px 8px #a1887f44;
+            opacity: 0.97;
+        }
+        caption {
+            caption-side: top;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #6d4c41;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+        th, td {
+            border: 1px solid #a1887f;
+            padding: 10px 16px;
+            text-align: center;
+        }
+        th {
+            background: #a1887f;
+            color: #fff;
+        }
+        tfoot td {
+            background: #d7ccc8;
+            color: #6d4c41;
+            font-weight: bold;
+        }
+        tr:nth-child(even) td {
+            background: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Tabela de Alunos</caption>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Matéria Favorita</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Isadora</td>
+                <td>16</td>
+                <td>Geografia</td>
+            </tr>
+            <tr>
+                <td>Ana</td>
+                <td>16</td>
+                <td>História</td>
+            </tr>
+            <tr>
+                <td>Gustavo</td>
+                <td>16</td>
+                <td>Biologia</td>
+            </tr>
+            <tr>
+                <td>Bruna</td>
+                <td>16</td>
+                <td>História</td>
+            </tr>
+            <tr>
+                <td>Julia</td>
+                <td>17</td>
+                <td>História</td>
+            </tr>
+            <tr>
+                <td>Thalia</td>
+                <td>17</td>
+                <td>História</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Total de alunos: 6</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
